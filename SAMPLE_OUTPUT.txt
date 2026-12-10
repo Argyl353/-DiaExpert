@@ -1,0 +1,42 @@
+
+DIAEXPERT - SAMPLE TEST RESULTS
+Developed by Group E
+========================================
+
+TEST CASE 1: Diabetes Range
+
+Patient Age: 45
+Fasting Glucose: 140 mg/dL
+HbA1c: 6.8%
+
+Result:
+Multiple diabetes-range results detected.
+
+----------------------------------------
+
+TEST CASE 2: Prediabetes Range
+
+Patient Age: 35
+Fasting Glucose: 110 mg/dL
+HbA1c: 6.0%
+
+Result:
+Prediabetes-range results detected.
+
+----------------------------------------
+
+TEST CASE 3: Normal Range
+
+Patient Age: 25
+Fasting Glucose: 90 mg/dL
+HbA1c: 5.2%
+
+Result:
+No diabetes-range result identified.
+
+========================================
+SYSTEM TESTING STATUS: PASSED (3/3)
+
+For educational purposes only.
+Results require professional medical
+interpretation.
