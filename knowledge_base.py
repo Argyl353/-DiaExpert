@@ -5,7 +5,7 @@
 # Diabetes Diagnosis Expert System
 # ==========================================
 
-SYSTEM_NAME = "DiaExpert"
+SYSTEM_NAME = "GROUP E CIVIL PROJECT"
 
 PROJECT_TITLE = (
     "Development of an Expert System "

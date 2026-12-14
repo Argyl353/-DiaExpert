@@ -19,14 +19,14 @@ from database import (
 )
 
 st.set_page_config(
-    page_title="DiaExpert",
+    page_title="GROUP E CIVIL PROJECT",
     page_icon="🩺",
     layout="wide"
 )
 
 initialize_database()
 
-st.title("🩺 DiaExpert")
+st.title("🩺 GROUP E CIVIL PROJECT")
 st.subheader(PROJECT_TITLE)
 st.write("Developed by Group E - University of Delta, Agbor")
 
@@ -40,7 +40,7 @@ page = st.sidebar.radio(
     [
         "Patient Assessment",
         "Assessment History",
-        "About DiaExpert",
+        "About GROUP E CIVIL PROJECT",
         "Participants"
     ]
 )
@@ -191,12 +191,12 @@ elif page == "Assessment History":
     else:
         st.info("No assessment records available.")
 
-elif page == "About DiaExpert":
+elif page == "About GROUP E CIVIL PROJECT":
 
-    st.header("About DiaExpert")
+    st.header("About GROUP E CIVIL PROJECT")
 
     st.write("""
-    DiaExpert is a rule-based expert system developed
+    GROUP E CIVIL PROJECT is a rule-based expert system developed
     to assess diabetes-related laboratory results
     and symptoms.
     """)
@@ -222,7 +222,7 @@ elif page == "About DiaExpert":
     st.subheader("Limitations")
 
     st.write("""
-    DiaExpert is an educational prototype.
+    GROUP E CIVIL PROJECT is an educational prototype.
     Its results require professional medical
     interpretation. Cloud database records may
     be lost when the application restarts.
@@ -237,5 +237,5 @@ elif page == "Participants":
 st.divider()
 
 st.caption(
-    "DiaExpert | Group E | University of Delta, Agbor"
+    "GROUP E CIVIL PROJECT | Group E | University of Delta, Agbor"
 )
