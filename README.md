@@ -42,10 +42,10 @@ python -m streamlit run app.py
 ## Online Access
 
 Landing Page:
-https://argyl353.github.io/-DiaExpert/
+https://argyl353.github.io/-group-e-civil-project/
 
 Expert System:
-https://diaexpert-group-e.streamlit.app/
+https://group-e-civil-project.streamlit.app/
 
 ## Database
 SQLite is used to manage fictional demonstration
